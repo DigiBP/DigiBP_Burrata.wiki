@@ -5,9 +5,9 @@ The as as-is process was divided into two parts. The scheduling process and the 
 ## Scheduling Process
 ![Scheduling Process](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/AS-IS%20-%20Schedule%20appointment.png)
 
-This illustration shows the process of scheduling a doctors from the point of view of the doctor's office.  
+This illustration shows the process of scheduling a doctors appointment from the point of view of the doctor's office.  
 It usually starts with a phone call of the patient. On the phone, the doctor's assistant coordinates the scheduling of the appointment with the help of the doctor's calendar. Once a possible appointment has been found, it is set and entered into the doctor's calendar. At the same time, the medical assistant informs the patient of the day and time of the appointment.  
-This process usually takes place over the telephone and is characterized by manual oral exchanges between patients and the medical assistant.  
+This process usually takes place over the telephone and is characterized by a back and forth conversation between patients and the medical assistant.  
 
 In summary, the process can be described as follows:
 
@@ -22,9 +22,9 @@ In summary, the process can be described as follows:
 ## Consultation Process
 ![Consultation Process](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/AS-IS%20-%20Consultation%20process.png ) 
 
-This diagram shows the process of the actual consultation with the doctor. Based on the set appointment, this process starts when the time of the appointment occurs. It starts with an initial collection of patient information by the medical assistant through a manual questioning of the patient.
+This diagram shows the process of the actual consultation with the doctor. Based on the set appointment, this process starts when the time of the appointment occurs. It starts with an initial collection of patient information by the medical assistant through questioning of the patient.
 If a patient file is not yet available, it is created with the basic data (name, birthday, place of residence, etc.).  
-As soon as the doctor is ready, he carries out the examination of the patient and enters the relevant information in the patient dossier. Based on the examination, the doctor makes the diagnosis and informs the patient about his or her condition and about further recovery actions. Based on the results of the examination, a decision is made as to whether medical assistance is required for recovery. If so, the doctor will issue a prescription which is handed out to the patient.
+As soon as the doctor is ready, he carries out the examination of the patient and enters the relevant information in the patient dossier. Based on the examination, the doctor makes the diagnosis and informs the patient about its condition and about further recovery actions. Based on the results of the examination, a decision is made as to whether medical assistance is required for recovery. If so, the doctor will issue a prescription which is handed out to the patient.
 
 | Process:     | Doctors Consultation                                                                                  |
 | ------------ | ----------------------------------------------------------------------------------------------------- |
