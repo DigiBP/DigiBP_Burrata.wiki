@@ -13,10 +13,10 @@ In summary, the process can be described as follows:
 
 | Process:     | Schedule appointment                                                                         |
 | ------------ | -------------------------------------------------------------------------------------------- |
-| Roles:       | Medical Assisstant, Patient                                                                  |
-| Accountable: | Medical Assisstant                                                                           |
+| Roles:       | Medical Assistant, Patient                                                                  |
+| Accountable: | Medical Assistant                                                                           |
 | Inputs:      | Telephone call with the patient request; Availability information from the doctor's calendar |
-| Outputs:     | Scheduled doctors appointment in the calender and communicated to the patient                |
+| Outputs:     | Scheduled doctors appointment in the calendar and communicated to the patient                |
 
 
 ## Consultation Process
@@ -28,7 +28,7 @@ As soon as the doctor is ready, he carries out the examination of the patient an
 
 | Process:     | Doctors Consultation                                                                                  |
 | ------------ | ----------------------------------------------------------------------------------------------------- |
-| Roles:       | Medical Assisstant, Patient, Doctor                                                                   |
+| Roles:       | Medical Assistant, Patient, Doctor                                                                   |
 | Accountable: | Doctor                                                                                                |
 | Inputs:      | Patient information from questioning the patient; Patient file if already existing; patient condition |
 | Outputs:     | Patient dossier; Patient diagnosis; Prescription if necessary                                         |
@@ -36,8 +36,10 @@ As soon as the doctor is ready, he carries out the examination of the patient an
 
 
 # Use Case - Patient Point of View
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+## Scheduling Process
+When a patient needs to see a doctor the patient usually schedules an appointment by phone with the medical assistant and directly gets the date and time.
+## Consultation Process
+After arriving at the doctor's office the patient provides his personal details to the medical assistant be be identified and for documentation in the patient file. After waiting in the waiting room the patient informs the doctor about its problem and is consulted and examined. Afterwards, depending on the diagnosis the patient is given a prescription to purchase medication. Finally, the patient leaves the doctor's office.
 
 # Decisions
 
