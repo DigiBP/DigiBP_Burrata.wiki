@@ -36,3 +36,23 @@ As soon as the doctor is ready, he carries out the examination of the patient an
 
 
 # Use Case - Patient Point of View
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+# Decisions
+
+| Decision:     | Kind of decision                                                                         |
+| ------------ | -------------------------------------------------------------------------------------------- |
+| Valid Social Number     | yes/no                                                                 |
+| Already Registered | yes/no                                                                           |
+| Critical Symptom      | yes/no*  |
+| Diagnosis     | The symptoms to determine the illness could be modeled in a decision table                |
+| Proposed Consultation time | yes/no** |
+| Medication required | yes/no |
+| Allergies | yes/no** |
+| Prescription needed | yes/no |
+
+
+(*) leads to a consultation in any case in the digitized process
+
+(**) Patient Point of View
