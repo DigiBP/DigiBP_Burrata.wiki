@@ -37,9 +37,9 @@ As soon as the doctor is ready, he carries out the examination of the patient an
 
 # Use Case - Patient Point of View
 ## Scheduling Process
-When a patient needs to see a doctor the patient usually schedules an appointment by phone with the medical assistant and directly gets the date and time.
+When a patient needs to see a doctor, the patient usually schedules an appointment by phone with the medical assistant and directly gets the date and time.
 ## Consultation Process
-After arriving at the doctor's office the patient provides his personal details to the medical assistant be be identified and for documentation in the patient file. After waiting in the waiting room the patient informs the doctor about its problem and is consulted and examined. Afterwards, depending on the diagnosis the patient is given a prescription to purchase medication. Finally, the patient leaves the doctor's office.
+After arriving at the doctor's office the patient provides its personal details to the medical assistant in order to be identified and for documentation in the patient file. After waiting in the waiting room the patient informs the doctor about its problem and is consulted and examined. Afterwards, depending on the diagnosis the patient is given a prescription to purchase medication. Finally, the patient leaves the doctor's office.
 
 # Decisions
 
