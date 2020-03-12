@@ -43,15 +43,15 @@ After arriving at the doctor's office the patient provides its personal details 
 
 # Decisions
 
-| Decision:     | Kind of decision                                                                         |
-| ------------ | -------------------------------------------------------------------------------------------- |
-| Already Registered | yes/no                                                                           |
-| Critical Symptom      | yes/no*  |
-| Diagnosis     | The symptoms to determine the illness could be modeled in a decision table                |
-| Suggested appointment suitable | yes/no** |
-| Medication required | yes/no |
-| Allergies | yes/no** |
-| Prescription needed | yes/no |
+| Decision:     | Input | Output | BPMN Task                                                                         |
+| ------------ | -------|--------|----------------------------------------------------------------------------- |
+| Already Registered | Personal Data | yes/no|  Schedule Doctors Appointment                                    |
+| Critical Symptom     | Symptoms  |yes/no*| Schedule Doctors Appointment|
+| Suggested appointment suitable |Time & Date|yes/no** | Inform patient about appointment |
+| Diagnosis     | Symptoms      | Diagnosis|     Consultation     |
+| Allergies | Allergies |yes/no**| Consultation |
+| Medication required | Diagnosis |yes/no| Inform patient about diagnosis|
+| Prescription needed | Medication |yes/no| Issue prescription | 
 
 
 (*) leads to a consultation in any case in the digitized process
