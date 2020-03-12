@@ -45,11 +45,10 @@ After arriving at the doctor's office the patient provides its personal details 
 
 | Decision:     | Kind of decision                                                                         |
 | ------------ | -------------------------------------------------------------------------------------------- |
-| Valid Social Number     | yes/no                                                                 |
 | Already Registered | yes/no                                                                           |
 | Critical Symptom      | yes/no*  |
 | Diagnosis     | The symptoms to determine the illness could be modeled in a decision table                |
-| Proposed Consultation time | yes/no** |
+| Suggested appointment suitable | yes/no** |
 | Medication required | yes/no |
 | Allergies | yes/no** |
 | Prescription needed | yes/no |
