@@ -43,7 +43,7 @@ After arriving at the doctor's office the patient provides its personal details 
 
 # Decisions
 
-| Decision:     | Input | Output | BPMN Task                                                                         |
+| Decision:     | Input | Output | BPMN Task       |
 | ------------ | -------|--------|----------------------------------------------------------------------------- |
 | Already Registered | Personal Data | yes/no|  Schedule Doctors Appointment                                    |
 | Critical Symptom     | Symptoms  |yes/no*| Schedule Doctors Appointment|
@@ -54,6 +54,6 @@ After arriving at the doctor's office the patient provides its personal details 
 | Prescription needed | Medication |yes/no| Issue prescription | 
 
 
-(*) leads to a consultation in any case in the digitized process
+(*) if a patient has no critical symptom, a consultation might no be required
 
 (**) Patient Point of View
