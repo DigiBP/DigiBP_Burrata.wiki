@@ -3,5 +3,10 @@ Last semester we learned in a collaboration project with the University Hospital
 
 # Project scenario 
 A person needs to make an appointment with the doctor for a consultation hour or because the person has a health issue. After getting the time and date, the patient visits the doctor’s office in person. Travelling to the medical institution can take a lot of time and could cause stress for the probably already concerned health condition of the patient. In some cases, patients need to be driven and/or accompanied by a family member or friend as the patient needs support. This can cause additional trouble for the accompanying person. As patients usually need a follow-up appointment the whole process can repeat itself several times.
+
+# Project scope
+We are focusing on the **family doctor model**. In this model the patient is obliged to consult the agreed family doctor (gatekeeper) first in the event of illness. The health insurance providers define which doctors may be selected as family doctor in the family doctor model. These doctors are either affiliated to family doctor networks or independently practicing physicians. The patient is not allowed to go directly to a specialist. 
+Furthermore, we exclude any interaction with health insurance providers in our process analysis and solution as the process would become to complex especially when it comes to billing and reimbursements.
+
 # Project goal
 Based on the scenario the project team's goal is to develop a solution which makes the process of getting an appointment and especially consulting the doctor more efficient in terms of cost and time.
