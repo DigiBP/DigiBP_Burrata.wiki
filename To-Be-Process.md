@@ -19,8 +19,12 @@ The "To be process" is triggered by the need of a patient to see it's family doc
 **Process description**
 
 The sub-process "Issue Prescription" is triggered by the need of the patient for a prescription medication. After receiving an e-mail notification the doctor doublechecks if the chat bot issued the right prescription based on the medical information provided by the patient. The doctor either issues the prescription which is then sent to the patient the sub-process "Schedule doctors appointment" is triggered.
+
 **Advantages**
 
+*Many prescription are already issued by the chat bot, only few have to be approved by the doctor
+*Less administrative work for assistant
+*More difficult issues are still checked by a doctor
 ---
 ## Sub-process for issuing a prescripton
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_issue_prescription.png)
