@@ -11,14 +11,13 @@ The "To be process" is triggered by the need of a patient to see it's family doc
 * Patients are less emotionally stressed as there is no travelling involved
 * Doctors have more time for patients who need a physical appointment
 * Lower costs on patient and doctor side
-* Patient's answers to medical questions and the medical advice given by the chat bot is automatically documented
+* Patient's answers to medical questions and the medical advice given by the chat bot is automatically documented in the patient file
 
 ---
 ## Sub-process for scheduling an appointment
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_schedule_appointment.png)
-
-
-description here
+**Process description**
+The sub-process "Issue Prescription" is triggered by the need of the patient for a prescription medication. After receiving an e-mail notification the doctor doublechecks if the chat bot issued the right prescription based on the medical information provided by the patient. The doctor either issues the prescription which is then sent to the patient the sub-process "Schedule doctors appointment" is triggered.
 
 ---
 ## Sub-process for issuing a prescripton
