@@ -19,7 +19,7 @@ The _To be process_ is triggered by the need of a patient to see it's family doc
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_schedule_appointment.png)
 
 ### Process description
-The _Schedule doctors appointment_ sub-process is triggered if the prescription from the chat bot is not approved by the doctor in the _Issue prescription_ sub-process or when it becomes apparent in the _Medical assistance consultation_ process that the patient needs to see a doctor in person due to the patient's health condition. After the patient accepted a proposed date in the _Schedule doctors appointment_ sub-process the chat bot automatically emails the appointment confirmation to the patient and saves it in the doctor's calendar. 
+The _Schedule doctors appointment_ sub-process is triggered if the prescription from the chat bot is not approved by the doctor in the _Issue prescription_ sub-process or when it becomes apparent in the _Medical assistance consultation_ process that the patient needs to see a doctor in person due to the patient's health condition. After the patient proposes a proposed date, the _Schedule doctors appointment_ sub-process checks for the availability in the calendar as long as a slot is found. The chat bot then automatically emails the appointment confirmation to the patient and saves it in the doctor's calendar. 
 
 ### Advantages
 * No human interaction from the doctors office is necessary
