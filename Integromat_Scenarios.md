@@ -7,7 +7,7 @@ To enable the Service Integration the Integromat service is used. This page cove
 <!-- blank line -->
 <figure class="video_container">
   <video controls="true" allowfullscreen="true" poster="path/to/poster_image.png">
-    <source src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Get_Patient_Information.mp4" type="video/mp4">
+    <source src="clips/wiki/Get_Patient_Information.mp4" type="video/mp4">
   </video>
 </figure>
 <!-- blank line -->
