@@ -4,17 +4,10 @@ To enable the Service Integration the Integromat service is used. This page cove
 
 ## Get Patient Information
 
-<!-- blank line -->
-<figure class="video_container">
-  <video controls="true" allowfullscreen="true" poster="path/to/poster_image.png">
-    <source src="clips/wiki/Get_Patient_Information.mp4" type="video/mp4">
-  </video>
-</figure>
-<!-- blank line -->
-
+![Integromat scenario for getting the patient information](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Add_Patient_to_Patient_List.gif)
 
 ## Add Patient to Patient List 
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Add_Patient_to_Patient_List.mp4" width="320" height="200" controls preload></video>  
+![Integromat scenario for adding patient information to the databese](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Add_Patient_to_Patient_List.gif)
 
 The POST body which is sent to Integromat therefore contains the following values:
 ```
@@ -33,7 +26,7 @@ These informaton are then saved in the patient sheet in the google sheet workboo
 ## Start of the Camunda Integromat Process
 The start of the process in camunda has to be triggered by a specific message 
 
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Start_Process_from_Dialogflow.webmhd.webm" width="320" height="200" controls preload></video>  
+![Start the camunda process triggered by a Dialogflow fulfillment ](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Start_Process_from_Dialogflow.gif)
 
 The result is an HTTP POST request with a body to start the process, already providing some variables. One example for this message which is sent to start the process looks like the following one:
 ```
@@ -54,12 +47,11 @@ The result is an HTTP POST request with a body to start the process, already pro
 ---
 
 ## Get Diagnosis
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Get_Diagnosis.mp4" width="320" height="200" controls preload></video>  
+![Integromat scenario for getting the diagnosis](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Get_Diagnosis.gif)
 
 ---
 
 ## Determine Treatement and Inform Patient
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Determine_Treatment.mp4" width="320" height="200" controls preload></video>  
 
 The determination of the treatment and the information of the patient is done via an Integromat scenario checking for the advice and medication based on the previously found diagnosis and solution ID. It checks for the drugs registered for the different solutions and if there is a prescription neededn. The call therefore contains these information as well as the insurance number of the patient to identify and select the email address for information purposes. For this, the POST request looks similar to the following body example:
 ```
@@ -73,7 +65,7 @@ The determination of the treatment and the information of the patient is done vi
 ---
 
 ## Check for Proposed Appointment
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Check_Appointment_Proposal.mp4" width="320" height="200" controls preload></video>  
+![Integromat scenario checking the appointment proposal](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Check_Appointment_Proposal.gif)
 
 The body of the POST request looks like the following:
 ```
@@ -107,7 +99,7 @@ The scenario then checks for possible conflicts in a Google Calendar and returns
 
 
 ## Set Appointment and inform patient
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Set_Appointment_Inform_Patient.mp4" width="320" height="200" controls preload></video>  
+![Integromat scenario actually scheduling the appointment](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Set_Appointment_Inform_Patient.gif)
 
 The input of this scenario contains the following information:
 ```
