@@ -3,7 +3,15 @@
 To enable the Service Integration the Integromat service is used. This page covers the implementation and documents the structure of the different scenarios.
 
 ## Get Patient Information
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Get_Patient_Information.mp4" width="320" height="200" controls preload></video>  
+
+<!-- blank line -->
+<figure class="video_container">
+  <video controls="true" allowfullscreen="true" poster="path/to/poster_image.png">
+    <source src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Get_Patient_Information.mp4" type="video/mp4">
+  </video>
+</figure>
+<!-- blank line -->
+
 
 ## Add Patient to Patient List 
 <video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Add_Patient_to_Patient_List.mp4" width="320" height="200" controls preload></video>  
