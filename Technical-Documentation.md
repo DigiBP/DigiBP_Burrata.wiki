@@ -9,10 +9,13 @@ This page provides a general overview of the idea and implementation of the Medi
 4. [Issue Prescription](#Issue-Prescription)
 
 ## Integromat Scenarios
-Most of the Service integration is implemented with the help of integromat. For this reason the integromat scenarios are checked under https://github.com/DigiBP/DigiBP_Burrata/tree/master/TO-BE%20Process/Integromat. The specific implementation and the requirements of the different webhocks can be found here:
+Most of the Service integration is implemented with the help of integromat. For this reason the integromat scenarios are checked under  
+* https://github.com/DigiBP/DigiBP_Burrata/tree/master/TO-BE%20Process/Integromat
 
-### [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation/Integromat_Scenarios) 
-
+The specific implementation and the requirements of the different webhooks can be found here:  
+  
+### [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios) 
+  
 
 ## Process Preparation in Dialogflow
 
@@ -32,7 +35,7 @@ This chapter covers a high level step by step documentation of the technical app
 ---
 ### Start of the Process
 A message triggers the start of the process in the heroku camunda environment after the patient entered the defined values Dialogflow. Therefore, the Dialogflow message is sent to the Integromat scenario which reformats the message from Dialogflow to meet the requirements of camunda.  
-See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation/Integromat_Scenarios#Start-of-the-Camunda-Integromat-Process) 
+See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#Start-of-the-Camunda-Integromat-Process) 
 
 ---
 ### Identify patient
