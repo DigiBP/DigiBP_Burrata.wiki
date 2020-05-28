@@ -25,7 +25,7 @@ These informaton are then saved in the patient sheet in the google sheet workboo
 ## Start of the Camunda Integromat Process
 The start of the process in camunda has to be triggered by a specific message 
 
-<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Start_Process_from_Dialogflow.mp4" width="320" height="200" controls preload></video>  
+<video src="https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/clips/wiki/Start_Process_from_Dialogflow.webmhd.webm" width="320" height="200" controls preload></video>  
 
 The result is an HTTP POST request with a body to start the process, already providing some variables. One example for this message which is sent to start the process looks like the following one:
 ```
