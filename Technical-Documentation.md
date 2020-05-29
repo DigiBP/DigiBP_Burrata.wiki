@@ -19,7 +19,7 @@ The specific implementation and the requirements of the different webhooks can b
 
 ## Process Preparation in Dialogflow
 
-Before the actual process starts in the process engine, some data and information preparation is done in a kind of dialog with Dialogflow. The following process illustrates the actions performed in Dialogflow. It is not meant to be deployed and serves for description and presentation.
+Before the actual process starts in the process engine, some data and information preparation is done where the Google Assistant implemented in Dialogflow and as Cloud Fullfillment, ask the users identity, general health questions or symptoms. The following process illustrates the actions performed in Dialogflow. It is not meant to be deployed and serves for description and presentation.
 
   
 
