@@ -15,23 +15,12 @@ The _To be process_ is triggered by the need of a patient to see it's family doc
 * Patient's answers to medical questions and the medical advice given by the chat bot is automatically documented in the patient file
 
 ---
-## Sub-process for scheduling an appointment
-![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_schedule_appointment.png)
-
-### Process description
-The _Schedule doctors appointment_ sub-process is triggered if the prescription from the chat bot is not approved by the doctor in the _Issue prescription_ sub-process or when it becomes apparent in the _Medical assistance consultation_ process that the patient needs to see a doctor in person due to the patient's health condition. After the patient proposes a proposed date, the _Schedule doctors appointment_ sub-process checks for the availability in the calendar as long as a slot is found. The chat bot then automatically emails the appointment confirmation to the patient and saves it in the doctor's calendar. 
-
-### Advantages
-* No human interaction from the doctors office is necessary
-* No unintentional date overlaps
-* Written confirmation for patient
----
 ## Sub-process for issuing a prescripton
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_issue_prescription.png)
 
 ### Process description
 
-The sub-process _Issue Prescription_ is triggered by the need of the patient for a prescription medication. After receiving an e-mail notification the doctor doublechecks if the chat bot issued the right prescription based on the medical information provided by the patient. The doctor either issues the prescription which is then sent to the patient the sub-process "Schedule doctors appointment" is triggered.
+The sub-process _Issue Prescription_ is triggered by the need of the patient for a prescription medication. After receiving an e-mail notification the doctor doublechecks if the chat bot issued the right prescription based on the medical information provided by the patient. The doctor either issues the prescription which is then sent to the patient or an actual appointment is scheduled if there is really a need to do so.  
 
 ### Advantages
 
