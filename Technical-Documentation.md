@@ -8,6 +8,8 @@ This page provides a general overview of the idea and implementation of the Medi
 3. [Process of Issuing a Prescription](#Issue-Prescription)
 4. [Integromat Scenarios](#Integromat-Scenarios)
 
+---
+---
 ## Process Preparation in Dialogflow
 
 Before the actual process starts in the process engine, some data and information preparation is done where the Google Assistant implemented in Dialogflow and as Cloud Fulfillment. It asks questions to identify the patient and general health questions. The following process illustrates the actions performed in Dialogflow. It is not meant to be deployed and serves for description and presentation.
@@ -26,8 +28,15 @@ Here, the Patient is asked questions like the name, email address and date of bi
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#add-patient-to-patient-list) 
 
 ### Ask for Symptomps
-As soon as the patient is Identified and a basic condition evaluation is performed with the result that there is no urgent need of a doctors consultation, the intent for asking about further symptoms is triggered. As soon as the patient entered the symptoms, the fulfillment triggers the camunda process
+As soon as the patient is Identified and a basic condition evaluation is performed with the result that there is no urgent need of a doctors consultation, the intent for asking about further symptoms is triggered. As soon as the patient entered the symptoms, the fulfillment triggers the camunda process.  
+See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#Start-of-the-Camunda-Integromat-Process) 
 
+### Ask Patient to Propose a Date
+In the case that the first evaluation of the situation discovers a major health issue, the patient is asked for a wished time for a doctors consultation. This date and time is then checkt in terms of availability by calling an Integromat scenario checking the Google calendar of the doctor. After the successful check of an available appointment, the camunda process is started with further evaluation of the situation.
+See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#check-for-proposed-appointment)
+
+---
+---
 
 ## Process of the First Contact
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_first_contact.png)
@@ -88,9 +97,7 @@ advice=object.Advice;
 ---
 
 ### Schedule appointment and inform patient
-The scheduling of an appointment is done with an Integromat Scenario receiving the following information
-
-The appointment date and the time are used for scheduling an appointment of generally 1 hour. Based in the insurance number the patient is informed about the appointment via email.  
+The appointment date and the time are used for scheduling an appointment of generally 1 hour. Based in the insurance number the patient is informed about the appointment via email. For this reason, the insurance number of the patient and the initially provided appointment time is used in the corresponding Integromat scenario.
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#set-appointment-and-inform-patient)
 
 ---
