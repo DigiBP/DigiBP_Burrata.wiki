@@ -4,7 +4,7 @@ To enable the Service Integration the Integromat service is used. This page cove
 
 ## Get Patient Information
 
-![Integromat scenario for getting the patient information](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Add_Patient_to_Patient_List.gif)
+![Integromat scenario for getting the patient information](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Get_Patient_Information.gif)
 
 ## Add Patient to Patient List 
 ![Integromat scenario for adding patient information to the databese](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Add_Patient_to_Patient_List.gif)
