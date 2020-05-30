@@ -6,4 +6,4 @@ The following links provide information about the DigiBP Project team Burrata.
 2. [As-Is Process](https://github.com/DigiBP/DigiBP_Burrata/wiki/As-Is-Process)
 3. [To-Be Process](https://github.com/DigiBP/DigiBP_Burrata/wiki/To-Be-Process)  
 4. [Technical Documentation](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation)
-   - [Integromat Scenarios](#Integromat-Scenarios)
+   - [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat-Scenarios)
