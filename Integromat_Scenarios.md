@@ -1,10 +1,17 @@
 # Integromat Scenarios of the Medical Chat Bot Service
 
-To enable the Service Integration the Integromat service is used. This page covers the implementation and documents the structure of the different scenarios.
+To enable the Service Integration the Integromat service is used. This page covers the implementation and documents the structure of the different scenarios. High resulution videos which can be paused in case of reproduction can be found [here](https://github.com/DigiBP/DigiBP_Burrata/tree/master/clips/wiki)
 
 ## Get Patient Information
 
-![Integromat scenario for getting the patient information](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Get_Patient_Information.gif)
+![Integromat scenario for getting the patient information](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Get_Patient_Information.gif)  
+
+The information and identification of the patient is done with the Integromat scenario above. It checks the existence of the insurance number in the respective Google Sheet with all patient information and returns the Full name as a proof of the saved information.
+The corresponding GET request looks like this, sending the insurance number in the URL:
+
+`<INTEGROMAT_URL>?InsuranceNumber=${insuranceNumber}`
+
+---
 
 ## Add Patient to Patient List 
 ![Integromat scenario for adding patient information to the databese](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Add_Patient_to_Patient_List.gif)
@@ -21,7 +28,8 @@ The POST body which is sent to Integromat therefore contains the following value
     "Address":address
 }
 ```
-These informaton are then saved in the patient sheet in the google sheet workbook which are then used for identification, the next time the user contacts. 
+These informaton are then saved in the patient sheet in the google sheet workbook which are then used for identification, the next time the user contacts.   
+In case the user already exists, the user is not stored a second time and the response contains this information.
 
 ## Start of the Camunda Integromat Process
 The start of the process in camunda has to be triggered by a specific message 
@@ -30,17 +38,42 @@ The start of the process in camunda has to be triggered by a specific message
 
 The result is an HTTP POST request with a body to start the process, already providing some variables. One example for this message which is sent to start the process looks like the following one:
 ```
-{  
-	"messageName":"firstContact",  
-	"processVariables":{  
-	"insuranceNumber":{"value":"756.1234.5678.96", "type":"String"},  
-	"fever" :{"value":"no", "type":"String"},  
-	"temperature":{"value":"38", "type":"String"},  
-	"fracture":{"value":"no", "type":"String"},  
-	"headInjury":{"value":"no", "type":"String"},  
-	"preCondition":{"value":"no", "type":"String"}, 
-	"symptomps":{"value":"Cough,Fever,Breathlessness,,","type":"String"}
-	}  
+{
+    "messageName": "firstContact",
+    "processVariables": {
+        "insuranceNumber": {
+            "value": "{{1.InsuranceNumber}}",
+            "type": "String"
+        },
+        "fever": {
+            "value": "no",
+            "type": "String"
+        },
+        "temperature": {
+            "value": "37",
+            "type": "long"
+        },
+        "fracture": {
+            "value": "no",
+            "type": "String"
+        },
+        "headInjury": {
+            "value": "no",
+            "type": "String"
+        },
+        "preCondition": {
+            "value": "no",
+            "type": "String"
+        },
+        "symptoms": {
+            "value": "{{1.Symptoms}}",
+            "type": "String"
+        },
+        "dateTime": {
+            "value": "nodate",
+            "type": "String"
+        }
+    }
 }
 ```
 
