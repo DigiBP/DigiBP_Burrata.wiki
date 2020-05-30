@@ -2,6 +2,15 @@
 
 To enable the Service Integration the Integromat service is used. This page covers the implementation and documents the structure of the different scenarios. High resulution videos which can be paused in case of reproduction can be found [here](https://github.com/DigiBP/DigiBP_Burrata/tree/master/clips/wiki)
 
+* [Get Patient Information](#Get-Patient-Information)
+* [Add Patient to Patient List](#Add-Patient-to-Patient-List)
+* [Start of the Camunda Process](#Start-of-the-Camunda-Process)
+* [Get Diagnosis](#Get-Diagnosis)
+* [Determine Treatment and Inform Patient](#Determine-Treatment-and-Inform-Patient)
+* [Check for Proposed Appointment](#Check-for-Proposed-Appointment)
+* [Set Appointment and inform patient](#Set-Appointment-and-inform-patient)
+
+
 ## Get Patient Information
 
 ![Integromat scenario for getting the patient information](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Get_Patient_Information.gif)  
@@ -31,8 +40,8 @@ The POST body which is sent to Integromat therefore contains the following value
 These informaton are then saved in the patient sheet in the google sheet workbook which are then used for identification, the next time the user contacts.   
 In case the user already exists, the user is not stored a second time and the response contains this information.
 
-## Start of the Camunda Integromat Process
-The start of the process in camunda has to be triggered by a specific message 
+## Start of the Camunda Process
+The start of the process in camunda has to be triggered with a specific formatted message. Because it is not possible to configure the outgoing Dialogflow fulfillment message, the message has to be parsed and formatted with Integromat. For this reason, the Webhook is called, parses the values and then triggers a POST request as shown below:
 
 ![Start the camunda process triggered by a Dialogflow fulfillment ](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Start_Process_from_Dialogflow.gif)
 
@@ -80,11 +89,34 @@ The result is an HTTP POST request with a body to start the process, already pro
 ---
 
 ## Get Diagnosis
+Because the diagnosis uses easy to maintain knowledge from a Google Sheet, the Integromat scenario getting a diagnosis searches in this Google sheet for identifying the condition and diagnosing the situation:
+
 ![Integromat scenario for getting the diagnosis](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Get_Diagnosis.gif)
+
+For this reason, the POST request contains the concatenated list of symptoms like this:   
+```
+{
+    "Symptoms":symptoms
+}
+```
+In case of a found diagnosis the Following information are sent back:
+```
+{
+    "Diagnosis": "{DiagnosisID}",
+    "MedicalSolution": "{MedicalSolutionID}"
+}
+```
+
+In case the diagnosis was not successful, the following response is sent:
+```
+{
+    "StandardAnswer": "no diagnosis"
+}
+```
 
 ---
 
-## Determine Treatement and Inform Patient
+## Determine Treatment and Inform Patient
 
 ![Integromat scenario for determining treatment and informing the patient](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Determine_Treatment.gif)
 
@@ -144,3 +176,19 @@ The input of this scenario contains the following information:
 }
 ```
 As shown in the video above, the appointment is then scheduled in the google calendar and an e-mail is sent to the patient identified by the isnurance number.
+
+---
+## Send Signed Prescription
+
+![Integromat scenario informing about the prescription](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Send_Signed_Prescription.gif)
+In case of the approval of the prescription by the doctor, the Integromat scenario above is triggered with the following information:
+```
+{
+    "InsuranceNumber": insuranceNumber,
+    "Advice": advice,
+    "Drugs": drugList,
+    "Signature": signature
+}
+```
+
+With the insurance number, the e-mail address of the patient is selected and an email with the advice, a list of drugs and the signature is sent to the patient.
