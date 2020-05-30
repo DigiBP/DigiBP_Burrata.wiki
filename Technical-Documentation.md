@@ -3,10 +3,22 @@
 This page provides a general overview of the idea and implementation of the Medical chat bot service.
 
 # Table of Contents
+1. [Integromat Scenarios](#Integromat-Scenarios)
 1. [Process Preparation in Dialogflow](#Process-Preparation-in-Dialogflow)
 2. [Process of the First Contact](#Process-of-the-First-Contact)
 3. [Process of Issuing a Prescription](#Issue-Prescription)
-4. [Integromat Scenarios](#Integromat-Scenarios)
+
+
+---
+---
+
+## Integromat Scenarios
+Most of the Service integration is implemented with the help of integromat. For this reason the integromat scenarios are checked under  
+* https://github.com/DigiBP/DigiBP_Burrata/tree/master/TO-BE%20Process/Integromat
+
+The specific implementation and the requirements of the different webhooks can be found here:  
+  
+### [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios) 
 
 ---
 ---
@@ -15,6 +27,7 @@ This page provides a general overview of the idea and implementation of the Medi
 Before the actual process starts in the process engine, some data and information preparation is done where the Google Assistant implemented in Dialogflow and as Cloud Fulfillment. It asks questions to identify the patient and general health questions. The following process illustrates the actions performed in Dialogflow. It is not meant to be deployed and serves for description and presentation.
 
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_dialogflow_docu.png)
+The source code executed on Dialogflow can be found [here](https://github.com/DigiBP/DigiBP_Burrata/tree/master/TO-BE%20Process/Chatbot)
 
 ### Ask for Insurance Number an General Health Condition  
 The Intent is triggered by an "Hello" from the user, followed by the question asking for the insurance number to identify the patient. In addition to that some basic questions about the condition of the patient are asked. Based on the insurance number the patient is identified by calling the Integromat scenario for identifying the patient.  
@@ -27,7 +40,7 @@ See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integ
 Here, the Patient is asked questions like the name, email address and date of birth. The answers of the patient are then processed and written to the database by calling the corresponding Integromat scenario.   
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#add-patient-to-patient-list) 
 
-### Ask for Symptomps
+### Ask for Symptoms
 As soon as the patient is Identified and a basic condition evaluation is performed with the result that there is no urgent need of a doctors consultation, the intent for asking about further symptoms is triggered. As soon as the patient entered the symptoms, the fulfillment triggers the camunda process.  
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#Start-of-the-Camunda-Integromat-Process) 
 
@@ -109,27 +122,35 @@ This process is meant to be a validation process in case of medical prescription
 
 ---
 ### Check collected information and prescription
+As a manual task, the doctor has to check the information collected by the chat bot service and approve the drawn conclusions. For this reason the form for the doctor shows information about:
+- Patient Name
+- Insurance Number
+- Symptoms
+- Diagnosis
+- Advice
+- Drug List
+
+And provides the input of an approval in form of an boolean value as well as the field for a signature to sign for the approval action.
 
 ---
 ### Confirm/Update and issue prescription
+In case the doctor approves the conclusion, including the advice and the drug list, the chat bot service triggers an Integromat scenario, informing the patient about the medical advice and the prescribed drugs. This is done in form of an official e-mail with the signature of the doctor.  
+See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#send-signed-prescription)  
 
 ### Schedule Appointment 
+In case the doctor does not approve the drawn conclusion and wants to take a look by himself, he is asked to schedule a meeting and has to provide a date and time for a possible appointment. 
 
 ### Check Appointment Proposal
+After the doctor entered a date and a time for a possible appointment, the Integromat scenario for checking the calender is called to confirm the availability.  
+See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#check-for-proposed-appointment)
+
+If this scenario returns that the entered time is not possible, the doctor has to adjust his input until the check is successful.
 
 ### Schedule Appointment and Inform Patient
+In case the check returns successfully, the appointment is scheduled by the chat bot service by calling an Integromat scenario, entering the appointment in the doctors calendar and informing the patient via e-mail.  
+See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#set-appointment-and-inform-patient)
 
----
----
 
-## Integromat Scenarios
-Most of the Service integration is implemented with the help of integromat. For this reason the integromat scenarios are checked under  
-* https://github.com/DigiBP/DigiBP_Burrata/tree/master/TO-BE%20Process/Integromat
-
-The specific implementation and the requirements of the different webhooks can be found here:  
-  
-### [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios) 
-  
 
 
 
