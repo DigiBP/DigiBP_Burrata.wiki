@@ -4,7 +4,7 @@ This page provides a general overview of the idea and implementation of the Medi
 
 # Table of Contents
 1. [Integromat Scenarios](#Integromat-Scenarios)
-1. [Process Preparation in Dialogflow](#Process-Preparation-in-Dialogflow)
+2. [Process Preparation in Dialogflow](#Process-Preparation-in-Dialogflow)
 2. [Process of the First Contact](#Process-of-the-First-Contact)
 3. [Process of Issuing a Prescription](#Issue-Prescription)
 
