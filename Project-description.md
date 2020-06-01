@@ -1,3 +1,12 @@
+# Table of Contents
+1. [Project context and domain](#Project-context-and-domain)
+1. [Project scenario](#Project-scenario)
+2. [Project scope](#Project-scope)
+3. [Project goal](#Project-goal)
+
+
+---
+---
 # Project context and domain
 Last semester we learned in a collaboration project with the University Hospital Basel in the module BPM that the degree of digitalisation and automation in the medical sector is quite low. We recognized that a lot of family doctors and hospitals still depend on paper and that physically visiting the medical institutions is a pain point for patients. Therefore, we are having a closer look on **opportunities in the domain of telemedicine in medical practices**.
 
