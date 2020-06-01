@@ -1,7 +1,7 @@
 # Table of Contents
 1. [As Is Process Description](#As-Is-Process-Description)
 2. [Use Case - Patient Point of View](#Use-Case---Patient-Point-of-View)
-
+3. [Decisions](#Decisions)
 
 # As Is Process Description
 
