@@ -27,7 +27,7 @@ The specific implementation and the requirements of the different webhooks can b
 Before the actual process starts in the process engine, some data and information preparation is done where the Google Assistant implemented in Dialogflow and as Cloud Fulfillment. It asks questions to identify the patient and general health questions. The following process illustrates the actions performed in Dialogflow. It is not meant to be deployed and serves for description and presentation.
 
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_dialogflow_docu.png)
-The source code executed on Dialogflow can be found [here](https://github.com/DigiBP/DigiBP_Burrata/tree/master/TO-BE%20Process/Chatbot)
+The source code executed on Dialogflow can be found [here](https://github.com/DigiBP/DigiBP_Burrata/blob/master/TO-BE%20Process/Firebase/index.js)
 
 ### Ask for Insurance Number an General Health Condition  
 The Intent is triggered by an "Hello" from the user, followed by the question asking for the insurance number to identify the patient. In addition, some basic questions about the condition of the patient are asked. Based on the insurance number the patient is identified by calling the Integromat scenario for identifying the patient.  
