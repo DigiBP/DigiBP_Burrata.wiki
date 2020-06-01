@@ -1,7 +1,4 @@
 # Table of Contents
-1. [Integromat Scenarios](#Integromat-Scenarios)
-
-# Table of Contents
 1. [To Be Process Description](#To-Be-Process-Description)
 
 ---
