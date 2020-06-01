@@ -15,7 +15,7 @@ To enable the Service Integration the Integromat service is used. This page cove
 
 ![Integromat scenario for getting the patient information](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Get_Patient_Information.gif)  
 
-The information and identification of the patient is done with the Integromat scenario above. It checks the existence of the insurance number in the respective Google Sheet with all patient information and returns the Full name as a proof of the saved information.
+The information and identification of the patient is done with the Integromat scenario above. It checks the existence of the insurance number in the respective Google Sheet with all patient information and returns the full name as a proof of the saved information.
 The corresponding GET request looks like this, sending the insurance number in the URL:
 
 `<INTEGROMAT_URL>?InsuranceNumber=${insuranceNumber}`
@@ -37,11 +37,11 @@ The POST body which is sent to Integromat therefore contains the following value
     "Address":address
 }
 ```
-These informaton are then saved in the patient sheet in the google sheet workbook which are then used for identification, the next time the user contacts.   
+This information is then saved in the patient sheet in the Google sheet workbook. Those data entries are used again for the identification, the next time the patient contacts the medical chat bot.   
 In case the user already exists, the user is not stored a second time and the response contains this information.
 
 ## Start of the Camunda Process
-The start of the process in camunda has to be triggered with a specific formatted message. Because it is not possible to configure the outgoing Dialogflow fulfillment message, the message has to be parsed and formatted with Integromat. For this reason, the Webhook is called, parses the values and then triggers a POST request as shown below:
+The start of the process in Camunda has to be triggered with a specific formatted message. Because it is not possible to configure the outgoing Dialogflow fulfillment message, the message has to be parsed and formatted with Integromat. For this reason, the Webhook is called, parses the values and then triggers a POST request as shown below:
 
 ![Start the camunda process triggered by a Dialogflow fulfillment ](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Start_Process_from_Dialogflow.gif)
 
@@ -99,7 +99,7 @@ For this reason, the POST request contains the concatenated list of symptoms lik
     "Symptoms":symptoms
 }
 ```
-In case of a found diagnosis the Following information are sent back:
+In case of a found diagnosis the Following information is sent back:
 ```
 {
     "Diagnosis": "{DiagnosisID}",
@@ -120,7 +120,7 @@ In case the diagnosis was not successful, the following response is sent:
 
 ![Integromat scenario for determining treatment and informing the patient](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Determine_Treatment.gif)
 
-The determination of the treatment and the information of the patient is done via an Integromat scenario checking for the advice and medication based on the previously found diagnosis and solution ID. It checks for the drugs registered for the different solutions and if there is a prescription neededn. The call therefore contains these information as well as the insurance number of the patient to identify and select the email address for information purposes. For this, the POST request looks similar to the following body example:
+The determination of the treatment and the information of the patient is done via an Integromat scenario checking for the advice and medication based on the previously found diagnosis and solution ID. It checks for the drugs registered for the different solutions and if there is a prescription needed. The call therefore contains this information as well as the insurance number of the patient to identify and select the email address for information purposes. For this, the POST request looks similar to the following body example:
 ```
 {
 	"MedicalSolution":"4",
