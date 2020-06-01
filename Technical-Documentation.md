@@ -24,7 +24,7 @@ The specific implementation and the requirements of the different webhooks can b
 ---
 ## Process Preparation in Dialogflow
 
-Before the actual process starts in the process engine, some data and information preparation is done where the Google Assistant implemented in Dialogflow and as Cloud Fulfillment. It asks questions to identify the patient and general health questions. The following process illustrates the actions performed in Dialogflow. It is not meant to be deployed and serves for description and presentation.
+Before the actual process is started in the camunda process engine, some data and information preparation is done. The preparation is done by the Google Assistant implemented in Dialogflow and as Cloud Fulfillment. It gathers information to identify the patient and about the general health of the patient to decide on further actions. The following process illustrates the actions performed in Dialogflow. It is not meant to be deployed and serves for description and presentation.
 
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_dialogflow_docu.png)
 The source code executed on Dialogflow can be found [here](https://github.com/DigiBP/DigiBP_Burrata/blob/master/TO-BE%20Process/Firebase/index.js)
