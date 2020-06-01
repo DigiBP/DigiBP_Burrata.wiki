@@ -1,6 +1,6 @@
 # Integromat Scenarios of the Medical Chat Bot Service
 
-To enable the Service Integration the Integromat service is used. This page covers the implementation and documents the structure of the different scenarios. High resulution videos which can be paused in case of reproduction can be found [here](https://github.com/DigiBP/DigiBP_Burrata/tree/master/clips/wiki)
+To enable the Service Integration the Integromat service is used. This page covers the implementation and documents the structure of the different scenarios. High resolution videos which can be paused in case of reproduction can be found [here](https://github.com/DigiBP/DigiBP_Burrata/tree/master/clips/wiki)
 
 * [Get Patient Information](#Get-Patient-Information)
 * [Add Patient to Patient List](#Add-Patient-to-Patient-List)
@@ -99,7 +99,7 @@ For this reason, the POST request contains the concatenated list of symptoms lik
     "Symptoms":symptoms
 }
 ```
-In case of a found diagnosis the Following information is sent back:
+In case of a found diagnosis the following information is sent back:
 ```
 {
     "Diagnosis": "{DiagnosisID}",
@@ -175,7 +175,7 @@ The input of this scenario contains the following information:
     "appointmentDate":dateTime
 }
 ```
-As shown in the video above, the appointment is then scheduled in the google calendar and an e-mail is sent to the patient identified by the insurance number.
+As shown in the video above, the appointment is then scheduled in the Google calendar and an e-mail is sent to the patient identified by the insurance number.
 
 ---
 ## Send Signed Prescription
