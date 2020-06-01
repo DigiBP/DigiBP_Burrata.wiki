@@ -41,11 +41,11 @@ Here, the Patient is asked questions like the name, email address and date of bi
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#add-patient-to-patient-list) 
 
 ### Ask for Symptoms
-As soon as the patient is Identified and a basic condition evaluation is performed with the result that there is no urgent need of a doctors consultation, the intent for asking about further symptoms is triggered. As soon as the patient entered the symptoms, the fulfillment triggers the camunda process.  
+As soon as the patient is Identified and a basic condition evaluation is performed with the result that there is no urgent need of a doctors consultation, the intent for asking about further symptoms is triggered. As soon as the patient entered the symptoms, the fulfillment triggers the Camunda process.  
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#Start-of-the-Camunda-Integromat-Process) 
 
 ### Ask Patient to Propose a Date
-In the case, that the first evaluation of the situation discovers a major health issue, the patient is asked for a wished time for a doctors consultation. This date and time is then checked in terms of availability by calling an Integromat scenario checking the Google calendar of the doctor. After the successful check of an available appointment, the camunda process is started with further evaluation of the situation.
+In the case, that the first evaluation of the situation discovers a major health issue, the patient is asked for a wished time for a doctors consultation. This date and time is then checked in terms of availability by calling an Integromat scenario checking the Google calendar of the doctor. After the successful check of an available appointment, the Camunda process is started with further evaluation of the situation.
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#check-for-proposed-appointment)
 
 ---
@@ -58,7 +58,7 @@ This chapter covers a high level step by step documentation of the technical app
 
 ---
 ### Start of the Process
-A message triggers the start of the process in the heroku camunda environment after the patient entered the defined values in Dialogflow. Therefore, the Dialogflow message is sent to the Integromat scenario which reformats the message from Dialogflow to meet the requirements of camunda.  
+A message triggers the start of the process in the heroku Camunda environment after the patient entered the defined values in Dialogflow. Therefore, the Dialogflow message is sent to the Integromat scenario which reformats the message from Dialogflow to meet the requirements of Camunda.  
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#Start-of-the-Camunda-Integromat-Process) 
 
 ---
