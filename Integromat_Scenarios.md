@@ -149,7 +149,7 @@ The scenario then checks for possible conflicts in a Google Calendar and returns
     "reason": "free"
     }
     ```
-* Response if the requested time is blocked by another appointment starting or ending in the requested timeslot:
+* Response if the requested time is blocked by another appointment starting or ending in the requested time slot:
     ```
     {
     "appointmentPossible":false
@@ -175,7 +175,7 @@ The input of this scenario contains the following information:
     "appointmentDate":dateTime
 }
 ```
-As shown in the video above, the appointment is then scheduled in the google calendar and an e-mail is sent to the patient identified by the isnurance number.
+As shown in the video above, the appointment is then scheduled in the google calendar and an e-mail is sent to the patient identified by the insurance number.
 
 ---
 ## Send Signed Prescription
@@ -191,4 +191,4 @@ In case of the approval of the prescription by the doctor, the Integromat scenar
 }
 ```
 
-With the insurance number, the e-mail address of the patient is selected and an email with the advice, a list of drugs and the signature is sent to the patient.
+By using the the insurance number, the e-mail address of the patient is selected and an email with the advice, a list of drugs and the signature is sent to the patient.
