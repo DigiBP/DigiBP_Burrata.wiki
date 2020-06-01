@@ -1,3 +1,8 @@
+# Table of Contents
+1. [As Is Process Description](#As-Is-Process-Description)
+2. [Use Case - Patient Point of View](#Use-Case---Patient-Point-of-View)
+
+
 # As Is Process Description
 
 The as as-is process was divided into two parts. The scheduling process and the consultation process.
