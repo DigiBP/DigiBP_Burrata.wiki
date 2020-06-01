@@ -15,3 +15,7 @@ The following links provide information about the DigiBP Project team Burrata.
    - [To Be Process Description](https://github.com/DigiBP/DigiBP_Burrata/wiki/To-Be-Process#to-be-process-description)
 4. [Technical Documentation](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation)
    - [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios)
+   - [Process Preparation in Dialogflow](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation#process-preparation-in-dialogflow)
+   - [Process of the First Contact](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation#process-of-the-first-contact)
+   - [Process of Issuing a Prescription](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation#process-of-issuing-a-prescription)
+5. [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios)
