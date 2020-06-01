@@ -1,3 +1,11 @@
+# Table of Contents
+1. [Integromat Scenarios](#Integromat-Scenarios)
+
+# Table of Contents
+1. [To Be Process Description](#To-Be-Process-Description)
+
+---
+---
 # To Be Process Description
 ## First contact with the chat bot service 
 
@@ -15,7 +23,7 @@ The _To be process_ is triggered by the need of a patient to see it's family doc
 * Patient's answers to medical questions and the medical advice given by the chat bot is automatically documented in the patient file
 
 ---
-## Sub-process for issuing a prescripton
+## Sub-process for issuing a prescription
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_issue_prescription.png)
 
 ### Process description
