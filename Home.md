@@ -20,3 +20,12 @@ The following links provide information about the DigiBP Project team Burrata.
    - [Process of Issuing a Prescription](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation#process-of-issuing-a-prescription)
 5. [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios)
 6. [Final Presentation and Submission]()
+
+---
+# The Project Team
+
+- Lars Moser - lars.moser@students.fhnw.ch
+- Kevin Saner - kevin.saner@students.fhnw.ch
+- Martin Peter Schmitz - martin.schmitz@students.fhnw.ch
+
+For details or account access please contact us personally.
