@@ -1,6 +1,6 @@
 # To be process - Technical Documentation
 
-This page provides a general overview of the idea and implementation of the Medical chat bot service.
+This page provides a general overview of the idea and implementation of the Medical Chat Bot service.
 
 # Table of Contents
 1. [Integromat Scenarios](#Integromat-Scenarios)
@@ -30,7 +30,7 @@ Before the actual process is started in the camunda process engine, some data an
 The source code executed on Dialogflow can be found [here](https://github.com/DigiBP/DigiBP_Burrata/blob/master/TO-BE%20Process/Firebase/index.js)
 
 ### Ask for Insurance Number an General Health Condition  
-The Intent is triggered by an "Hello" from the user, followed by the question asking for the insurance number to identify the patient. In addition, some basic questions about the condition of the patient are asked. Based on the insurance number the patient is identified by calling the Integromat scenario for identifying the patient.  
+The intent is triggered by an "Hello" from the user, followed by the question asking for the insurance number to identify the patient. In addition, some questions about the basic health condition of the patient are asked. Based on the insurance number the patient is identified by calling the Integromat scenario for identifying the patient.  
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#get-patient-information) 
 
 * If the identity check is successful, the process proceeds.
@@ -64,7 +64,7 @@ See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integ
 ---
 ### Identify patient
 The identification of the patient is done by an Integromat scenario selecting the patient information out of a Google sheet by using the previously inserted insurance Number.  
-This step is already performed before in the Dialogflow preparation, but here again to make sure the process does not miss this essential information in later steps.
+This step is already performed before in the Dialogflow preparation, but here again to make sure the process does not miss this essential information in later steps. 
 See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios#get-patient-information) 
 
 ---
