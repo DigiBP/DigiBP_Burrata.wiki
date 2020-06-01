@@ -115,7 +115,7 @@ See [Corresponding Scenario](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integ
 
 ---
 ---
-## Issue Prescription
+## Process of Issuing a Prescription
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Burrata/master/images/wiki/TO-BE_Process_issue_prescription.png)
 
 This process is meant to be a validation process in case of medical prescriptions. Here a doctor is in place to confirm and validate the conclusions drawn by the chat bot service based on the collected information. 
