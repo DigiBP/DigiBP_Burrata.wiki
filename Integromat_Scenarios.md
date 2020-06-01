@@ -120,7 +120,7 @@ In case the diagnosis was not successful, the following response is sent:
 
 ![Integromat scenario for determining treatment and informing the patient](https://github.com/DigiBP/DigiBP_Burrata/blob/master/clips/gif/Determine_Treatment.gif)
 
-The determination of the treatment and the information of the patient is done via an Integromat scenario checking for the advice and medication based on the previously found diagnosis and solution ID. It checks for the drugs registered for the different solutions and if there is a prescription needed. The call therefore contains this information as well as the insurance number of the patient to identify and select the email address for information purposes. For this, the POST request looks similar to the following body example:
+The determination of the treatment and the information of the patient is done via an Integromat scenario checking for the advice and medication based on the previously found diagnosis and solution ID. It checks for the drugs registered for the different solutions and if there is a prescription needed. The call therefore contains this information as well as the insurance number of the patient to identify and select the email address for information purposes. Additionally, in the execution of the scenario the medical solution and the diagnosis are logged in a history table. The POST request looks similar to the following body example:
 ```
 {
 	"MedicalSolution":"4",
