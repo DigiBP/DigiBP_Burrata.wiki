@@ -28,4 +28,4 @@ The following links provide information about the DigiBP Project team Burrata.
 - Kevin Saner - kevin.saner@students.fhnw.ch
 - Martin Peter Schmitz - martin.schmitz@students.fhnw.ch
 
-For details or account access please contact us personally.
+For details on account access please contact us personally.
