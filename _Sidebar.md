@@ -15,4 +15,4 @@
    - [Process of the First Contact](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation#process-of-the-first-contact)
    - [Process of Issuing a Prescription](https://github.com/DigiBP/DigiBP_Burrata/wiki/Technical-Documentation#process-of-issuing-a-prescription)
 5. [Integromat Scenarios](https://github.com/DigiBP/DigiBP_Burrata/wiki/Integromat_Scenarios)
-6. [Final Presentation and Submission]()
+6. [Final Presentation and Submission](https://github.com/DigiBP/DigiBP_Burrata/wiki/Presentation)
